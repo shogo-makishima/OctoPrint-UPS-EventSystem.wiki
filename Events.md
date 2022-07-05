@@ -1,4 +1,5 @@
-# Список событий:
+# Events List:
+<br/><br/>
 ### **PT_LOG | PT_WARNING | PT_ERROR | PT_SUCCESS [s]** <br/><br/> &nbsp;&nbsp;_Output log in logger (print)_
 #### &nbsp;&nbsp;&nbsp; s [str] -> "Hello, World!"
 > _Any string_
