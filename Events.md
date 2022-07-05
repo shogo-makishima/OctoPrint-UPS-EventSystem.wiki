@@ -1,12 +1,11 @@
 # Список событий:
-
-### [1] **PT_LOG | PT_WARNING | PT_ERROR | PT_SUCCESS [s]** <br/><br/> _Вывод строки в консоль_
-#### s [str] -> "Hello, World!"
-> _Любая строка_
-### [2] **PT_PAUSE_PRINT** <br/><br/> _Приостановить печать_
-### [3] **PT_PAUSE_RESUME** <br/><br/> _Продолжить печать_
-### [4] **PT_SEND_GCODE [gcode] [state]** <br/><br/> _Отправка GCODE на принтер_
-#### gcode [str] -> "M115"
-> _Строка GCODE_
-#### state [str] -> ANY | OPEN_SERIAL | DETECT_SERIAL | DETECT_BAUDRATE | CONNECTING | OPERATIONAL | PRINTING | PAUSED | CLOSED | ERROR | CLOSED_WITH_ERROR | TRANSFERING_FILE | OFFLINE | UNKNOWN | NONE
-> _Текущее состояние принтера_
+### **PT_LOG | PT_WARNING | PT_ERROR | PT_SUCCESS [s]** <br/><br/> &nbsp;&nbsp;_Output log in logger (print)_
+#### &nbsp;&nbsp;&nbsp; s [str] -> "Hello, World!"
+> _Any string_
+### **PT_PAUSE_PRINT** <br/><br/> &nbsp;&nbsp;_Pause 3D printing_
+### **PT_PAUSE_RESUME** <br/><br/> &nbsp;&nbsp;_Resume 3D printing_
+### **PT_SEND_GCODE [gcode] [state]** <br/><br/> &nbsp;&nbsp;_Send GCODE to 3D printer_
+#### &nbsp;&nbsp;&nbsp; gcode [str] -> "M115"
+> _Any GCODE string_
+#### &nbsp;&nbsp;&nbsp; state [str] -> ANY | OPEN_SERIAL | DETECT_SERIAL | DETECT_BAUDRATE | CONNECTING | OPERATIONAL | PRINTING | PAUSED | CLOSED | ERROR | CLOSED_WITH_ERROR | TRANSFERING_FILE | OFFLINE | UNKNOWN | NONE
+> _Current printer state_
