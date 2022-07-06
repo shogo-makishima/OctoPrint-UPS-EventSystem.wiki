@@ -10,3 +10,5 @@
 > _Any GCODE string_
 #### &nbsp;&nbsp;&nbsp; state [str] -> ANY | OPEN_SERIAL | DETECT_SERIAL | DETECT_BAUDRATE | CONNECTING | OPERATIONAL | PRINTING | PAUSED | CLOSED | ERROR | CLOSED_WITH_ERROR | TRANSFERING_FILE | OFFLINE | UNKNOWN | NONE
 > _Current printer state_
+### **PT_SAVE_TEMP** <br/><br/> &nbsp;&nbsp;_Save current temperature to temporary buffer_
+### **PT_LOAD_TEMP** <br/><br/> &nbsp;&nbsp;_Load temperature from temporary buffer_
